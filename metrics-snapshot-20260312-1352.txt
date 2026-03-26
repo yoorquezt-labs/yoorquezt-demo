@@ -1,0 +1,83 @@
+[1m[0;36m
+╔══════════════════════════════════════════════════════╗
+║        YoorQuezt Platform — Metrics Report          ║
+║        2026-03-12 13:52:23 EDT              ║
+╚══════════════════════════════════════════════════════╝
+[0m
+
+[1m[0;36m━━━ Service Health ━━━[0m
+  mesh                             [0;32mUP[0m
+  mev-engine                       [0;32mUP[0m
+  ofa-proxy                        [0;31mDOWN[0m
+  gateway                          [0;32mUP[0m
+
+[1m[0;36m━━━ Mesh Network ━━━[0m
+  Connected Peers                  mesh-node-4=8
+mesh-node-5=7
+mesh-node-7=11
+mesh-node-1=6
+mesh-node-6=9
+mesh-node-2=10
+mesh-node-3=12
+  Mempool Size                     mesh-node-4=10873
+mesh-node-5=334
+mesh-node-7=10909
+mesh-node-1=195
+mesh-node-6=10855
+mesh-node-2=21390
+mesh-node-3=10865
+  Block Height                     mesh-node-4=1
+mesh-node-5=1
+mesh-node-7=1
+mesh-node-1=50
+mesh-node-6=1
+mesh-node-2=1
+mesh-node-3=1
+  Uptime                           25.1 min
+
+[1m[0;36m━━━ MEV Engine ━━━[0m
+  Auction Ticks                    273.0
+  Bundles Processed                18109.0
+  Bundles Ranked                   14362.0
+  Bundles Submitted                32719.0
+  Blocks Built                     272.0
+
+[1m[0;36m━━━ Latency ━━━[0m
+  Auction Tick (avg)               5364.29 ms
+  Rank Duration (avg)              25.32 ms
+  Sim Duration (avg)               5304.082 ms
+
+[1m[0;36m━━━ Throughput (1m rate) ━━━[0m
+  Bundle Processing                6.1/s
+  Bundle Submission                10.0/s
+
+[1m[0;36m━━━ Revenue & Risk ━━━[0m
+  Block Profit                     0.000000 ETH
+  MEV Extracted                    0.000000 ETH
+  User Rebates                     0.000000 ETH
+  Risk Status                      [0;32mOK[0m
+  Blocked Actors                   0.0
+
+[1m[0;36m━━━ Strategy Counters ━━━[0m
+  Arb Opportunities                0.0
+  Arb Bundles Submitted            0.0
+  Cross-chain Opps                 0.0
+
+[1m[0;36m━━━ Traffic Generator ━━━[0m
+  bundles                          32822
+  errors                           111
+  intents                          9847
+  mode                             daytrading
+  multiplier                       0.1
+  phase                            overnight
+  protect                          16411
+  txs                              163959
+
+[1m[0;36m━━━ Endpoints ━━━[0m
+  Grafana                          http://localhost:3001  (admin/yoorquezt)
+  Prometheus                       http://localhost:9091
+  Mesh API                         http://localhost:8080
+  MEV Engine                       http://localhost:9090
+  OFA Proxy                        http://localhost:9100
+  Gateway (WS)                     ws://localhost:9099
+

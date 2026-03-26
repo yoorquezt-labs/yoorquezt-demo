@@ -1,0 +1,36 @@
+=== Phase: pre-market | 2026-03-11T20:35:51Z to 2026-03-11T20:42:34Z ===
+Duration: 5 snapshots over 27m46s
+Avg tx/s: 0.0 | Avg bundle/s: 0.0
+Total txs: 0 | Total bundles: 0 | Total protect: 0 | Total intents: 0
+Errors: 0
+MEV auction ticks: 133 | Arb opps: 0 | Protected txs: 0
+Relays: 0 | Stored bundles: 0 | Stored blocks: 0
+Avg peers/node: 0.7 | Healthy node rate: 0.0%
+
+=== Phase: pre-market | 2026-03-11T21:35:48Z to 2026-03-11T21:42:56Z ===
+Duration: 5 snapshots over 1h28m8s
+Avg tx/s: 0.0 | Avg bundle/s: 0.0
+Total txs: 0 | Total bundles: 0 | Total protect: 0 | Total intents: 0
+Errors: 0
+MEV auction ticks: 0 | Arb opps: 0 | Protected txs: 0
+Relays: 0 | Stored bundles: 0 | Stored blocks: 0
+Avg peers/node: 0.6 | Healthy node rate: 0.0%
+
+=== Phase: pre-market | 2026-03-11T22:35:15Z to 2026-03-11T22:43:20Z ===
+Duration: 7 snapshots over 2h28m32s
+Avg tx/s: 0.0 | Avg bundle/s: 0.0
+Total txs: 0 | Total bundles: 0 | Total protect: 0 | Total intents: 0
+Errors: 0
+MEV auction ticks: 0 | Arb opps: 0 | Protected txs: 0
+Relays: 0 | Stored bundles: 0 | Stored blocks: 0
+Avg peers/node: 0.6 | Healthy node rate: 0.0%
+
+=== Phase: pre-market | 2026-03-11T23:36:09Z to 2026-03-11T23:43:48Z ===
+Duration: 9 snapshots over 3h29m0s
+Avg tx/s: 0.0 | Avg bundle/s: 0.0
+Total txs: 0 | Total bundles: 0 | Total protect: 0 | Total intents: 0
+Errors: 0
+MEV auction ticks: 0 | Arb opps: 0 | Protected txs: 0
+Relays: 0 | Stored bundles: 0 | Stored blocks: 0
+Avg peers/node: 3.5 | Healthy node rate: 0.0%
+

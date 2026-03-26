@@ -1,0 +1,27 @@
+=== Phase: starting | 2026-03-12T16:50:58Z to 2026-03-12T16:50:58Z ===
+Duration: 1 snapshots over 0s
+Avg tx/s: 0.0 | Avg bundle/s: 0.0
+Total txs: 0 | Total bundles: 0 | Total protect: 0 | Total intents: 0
+Errors: 0
+MEV auction ticks: 3 | Arb opps: 0 | Protected txs: 0
+Relays: 0 | Stored bundles: 0 | Stored blocks: 0
+Avg peers/node: 3.4 | Healthy node rate: 100.0%
+
+=== Phase: starting | 2026-03-12T16:57:38Z to 2026-03-12T16:57:38Z ===
+Duration: 1 snapshots over 0s
+Avg tx/s: 0.0 | Avg bundle/s: 0.0
+Total txs: 0 | Total bundles: 0 | Total protect: 0 | Total intents: 0
+Errors: 0
+MEV auction ticks: 0 | Arb opps: 0 | Protected txs: 0
+Relays: 0 | Stored bundles: 0 | Stored blocks: 0
+Avg peers/node: 9.0 | Healthy node rate: 100.0%
+
+=== Phase: starting | 2026-03-12T20:39:31Z to 2026-03-12T20:39:31Z ===
+Duration: 1 snapshots over 0s
+Avg tx/s: 0.0 | Avg bundle/s: 0.0
+Total txs: 0 | Total bundles: 0 | Total protect: 0 | Total intents: 0
+Errors: 0
+MEV auction ticks: 0 | Arb opps: 0 | Protected txs: 0
+Relays: 0 | Stored bundles: 0 | Stored blocks: 0
+Avg peers/node: 8.9 | Healthy node rate: 100.0%
+

@@ -1,0 +1,18 @@
+=== Phase: after-hours | 2026-03-17T00:25:23Z to 2026-03-17T01:51:28Z ===
+Duration: 80 snapshots over 6h49m0s
+Avg tx/s: 0.0 | Avg bundle/s: 0.0
+Total txs: 0 | Total bundles: 0 | Total protect: 0 | Total intents: 0
+Errors: 0
+MEV auction ticks: 0 | Arb opps: 0 | Protected txs: 0
+Relays: 0 | Stored bundles: 0 | Stored blocks: 0
+Avg peers/node: 0.0 | Healthy node rate: 0.0%
+
+=== Phase: after-hours | 2026-03-17T16:46:08Z to 2026-03-17T19:25:32Z ===
+Duration: 80 snapshots over 14h49m0s
+Avg tx/s: 0.0 | Avg bundle/s: 0.0
+Total txs: 0 | Total bundles: 0 | Total protect: 0 | Total intents: 0
+Errors: 0
+MEV auction ticks: 0 | Arb opps: 0 | Protected txs: 0
+Relays: 0 | Stored bundles: 0 | Stored blocks: 0
+Avg peers/node: 0.0 | Healthy node rate: 0.0%
+

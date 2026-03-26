@@ -1,0 +1,36 @@
+=== Phase: overnight | 2026-03-11T20:14:48Z to 2026-03-11T20:34:11Z ===
+Duration: 13 snapshots over 19m23s
+Avg tx/s: 0.0 | Avg bundle/s: 0.0
+Total txs: 0 | Total bundles: 0 | Total protect: 0 | Total intents: 0
+Errors: 0
+MEV auction ticks: 102 | Arb opps: 0 | Protected txs: 0
+Relays: 0 | Stored bundles: 0 | Stored blocks: 0
+Avg peers/node: 0.9 | Healthy node rate: 0.0%
+
+=== Phase: overnight | 2026-03-11T21:20:17Z to 2026-03-11T21:34:04Z ===
+Duration: 9 snapshots over 1h19m16s
+Avg tx/s: 0.0 | Avg bundle/s: 0.0
+Total txs: 0 | Total bundles: 0 | Total protect: 0 | Total intents: 0
+Errors: 0
+MEV auction ticks: 15 | Arb opps: 0 | Protected txs: 0
+Relays: 0 | Stored bundles: 0 | Stored blocks: 0
+Avg peers/node: 0.7 | Healthy node rate: 0.0%
+
+=== Phase: overnight | 2026-03-11T22:21:21Z to 2026-03-11T22:33:51Z ===
+Duration: 10 snapshots over 2h19m3s
+Avg tx/s: 0.0 | Avg bundle/s: 0.0
+Total txs: 0 | Total bundles: 0 | Total protect: 0 | Total intents: 0
+Errors: 0
+MEV auction ticks: 0 | Arb opps: 0 | Protected txs: 0
+Relays: 0 | Stored bundles: 0 | Stored blocks: 0
+Avg peers/node: 0.7 | Healthy node rate: 0.0%
+
+=== Phase: overnight | 2026-03-11T23:20:09Z to 2026-03-11T23:34:57Z ===
+Duration: 15 snapshots over 3h20m9s
+Avg tx/s: 0.0 | Avg bundle/s: 0.0
+Total txs: 0 | Total bundles: 0 | Total protect: 0 | Total intents: 0
+Errors: 0
+MEV auction ticks: 0 | Arb opps: 0 | Protected txs: 0
+Relays: 0 | Stored bundles: 0 | Stored blocks: 0
+Avg peers/node: 1.4 | Healthy node rate: 0.0%
+

@@ -1,0 +1,54 @@
+=== Phase: evening | 2026-03-12T00:10:48Z to 2026-03-12T00:19:48Z ===
+Duration: 10 snapshots over 4h5m0s
+Avg tx/s: 0.0 | Avg bundle/s: 0.0
+Total txs: 0 | Total bundles: 0 | Total protect: 0 | Total intents: 0
+Errors: 0
+MEV auction ticks: 0 | Arb opps: 0 | Protected txs: 0
+Relays: 0 | Stored bundles: 0 | Stored blocks: 0
+Avg peers/node: 0.6 | Healthy node rate: 0.0%
+
+=== Phase: evening | 2026-03-12T01:10:48Z to 2026-03-12T01:19:48Z ===
+Duration: 10 snapshots over 5h5m0s
+Avg tx/s: 0.0 | Avg bundle/s: 0.0
+Total txs: 0 | Total bundles: 0 | Total protect: 0 | Total intents: 0
+Errors: 0
+MEV auction ticks: 106 | Arb opps: 0 | Protected txs: 0
+Relays: 0 | Stored bundles: 0 | Stored blocks: 0
+Avg peers/node: 0.9 | Healthy node rate: 0.0%
+
+=== Phase: evening | 2026-03-12T10:01:11Z to 2026-03-12T10:33:23Z ===
+Duration: 10 snapshots over 6h5m0s
+Avg tx/s: 0.0 | Avg bundle/s: 0.0
+Total txs: 0 | Total bundles: 0 | Total protect: 0 | Total intents: 0
+Errors: 0
+MEV auction ticks: 0 | Arb opps: 0 | Protected txs: 0
+Relays: 0 | Stored bundles: 0 | Stored blocks: 0
+Avg peers/node: 0.9 | Healthy node rate: 0.0%
+
+=== Phase: evening | 2026-03-12T12:56:31Z to 2026-03-12T13:05:31Z ===
+Duration: 10 snapshots over 7h5m0s
+Avg tx/s: 0.0 | Avg bundle/s: 0.0
+Total txs: 0 | Total bundles: 0 | Total protect: 0 | Total intents: 0
+Errors: 0
+MEV auction ticks: 0 | Arb opps: 0 | Protected txs: 0
+Relays: 0 | Stored bundles: 0 | Stored blocks: 0
+Avg peers/node: 0.9 | Healthy node rate: 0.0%
+
+=== Phase: evening | 2026-03-12T13:56:31Z to 2026-03-12T14:05:31Z ===
+Duration: 10 snapshots over 8h5m0s
+Avg tx/s: 0.0 | Avg bundle/s: 0.0
+Total txs: 0 | Total bundles: 0 | Total protect: 0 | Total intents: 0
+Errors: 0
+MEV auction ticks: 0 | Arb opps: 0 | Protected txs: 0
+Relays: 0 | Stored bundles: 0 | Stored blocks: 0
+Avg peers/node: 0.9 | Healthy node rate: 0.0%
+
+=== Phase: evening | 2026-03-12T14:56:31Z to 2026-03-12T15:05:31Z ===
+Duration: 10 snapshots over 9h5m0s
+Avg tx/s: 0.0 | Avg bundle/s: 0.0
+Total txs: 0 | Total bundles: 0 | Total protect: 0 | Total intents: 0
+Errors: 0
+MEV auction ticks: 0 | Arb opps: 0 | Protected txs: 0
+Relays: 0 | Stored bundles: 0 | Stored blocks: 0
+Avg peers/node: 0.9 | Healthy node rate: 0.0%
+

@@ -1,0 +1,9 @@
+=== Phase: evening | 2026-03-16T03:29:59Z to 2026-03-16T13:38:59Z ===
+Duration: 80 snapshots over 24h0m0s
+Avg tx/s: 0.0 | Avg bundle/s: 0.0
+Total txs: 0 | Total bundles: 0 | Total protect: 0 | Total intents: 0
+Errors: 0
+MEV auction ticks: 0 | Arb opps: 0 | Protected txs: 0
+Relays: 0 | Stored bundles: 0 | Stored blocks: 0
+Avg peers/node: 0.0 | Healthy node rate: 14.3%
+

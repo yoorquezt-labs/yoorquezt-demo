@@ -1,0 +1,83 @@
+[1m[0;36m
+╔══════════════════════════════════════════════════════╗
+║        YoorQuezt Platform — Metrics Report          ║
+║        2026-03-12 13:14:31 EDT              ║
+╚══════════════════════════════════════════════════════╝
+[0m
+
+[1m[0;36m━━━ Service Health ━━━[0m
+  mesh                             [0;32mUP[0m
+  mev-engine                       [0;32mUP[0m
+  ofa-proxy                        [0;31mDOWN[0m
+  gateway                          [0;32mUP[0m
+
+[1m[0;36m━━━ Mesh Network ━━━[0m
+  Connected Peers                  mesh-node-1=12
+mesh-node-6=9
+mesh-node-3=6
+mesh-node-7=11
+mesh-node-5=10
+mesh-node-2=8
+mesh-node-4=7
+  Mempool Size                     mesh-node-1=7052
+mesh-node-6=7053
+mesh-node-3=202
+mesh-node-7=7100
+mesh-node-5=7010
+mesh-node-2=7021
+mesh-node-4=7024
+  Block Height                     mesh-node-1=1
+mesh-node-6=1
+mesh-node-3=34
+mesh-node-7=1
+mesh-node-5=1
+mesh-node-2=1
+mesh-node-4=1
+  Uptime                           17.1 min
+
+[1m[0;36m━━━ MEV Engine ━━━[0m
+  Auction Ticks                    84.0
+  Bundles Processed                5525.0
+  Bundles Ranked                   4369.0
+  Bundles Submitted                9976.0
+  Blocks Built                     83.0
+
+[1m[0;36m━━━ Latency ━━━[0m
+  Auction Tick (avg)               5290.61 ms
+  Rank Duration (avg)              25.02 ms
+  Sim Duration (avg)               5285.917 ms
+
+[1m[0;36m━━━ Throughput (1m rate) ━━━[0m
+  Bundle Processing                6.1/s
+  Bundle Submission                10.0/s
+
+[1m[0;36m━━━ Revenue & Risk ━━━[0m
+  Block Profit                     0.000000 ETH
+  MEV Extracted                    0.000002 ETH
+  User Rebates                     0.000002 ETH
+  Risk Status                      [0;32mOK[0m
+  Blocked Actors                   0.0
+
+[1m[0;36m━━━ Strategy Counters ━━━[0m
+  Arb Opportunities                0.0
+  Arb Bundles Submitted            0.0
+  Cross-chain Opps                 0.0
+
+[1m[0;36m━━━ Traffic Generator ━━━[0m
+  bundles                          10106
+  errors                           0
+  intents                          3031
+  mode                             daytrading
+  multiplier                       0.1
+  phase                            overnight
+  protect                          5053
+  txs                              50518
+
+[1m[0;36m━━━ Endpoints ━━━[0m
+  Grafana                          http://localhost:3001  (admin/yoorquezt)
+  Prometheus                       http://localhost:9091
+  Mesh API                         http://localhost:8080
+  MEV Engine                       http://localhost:9090
+  OFA Proxy                        http://localhost:9100
+  Gateway (WS)                     ws://localhost:9099
+
