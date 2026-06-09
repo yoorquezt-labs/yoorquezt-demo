@@ -1,6 +1,6 @@
 module github.com/yoorquezt-labs/yoorquezt-demo
 
-go 1.25.0
+go 1.25.11
 
 require (
 	github.com/redis/go-redis/v9 v9.18.0
